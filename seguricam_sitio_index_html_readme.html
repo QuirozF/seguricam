@@ -1,0 +1,222 @@
+<!-- index.html - Seguricam \nResponsive single-file site (HTML, CSS, JS)\nPlace this file as `index.html` and deploy to GitHub Pages or Netlify.\n-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seguricam — Soluciones en CCTV y Seguridad</title>
+  <meta name="description" content="Seguricam — Instalación y mantenimiento de cámaras de seguridad, monitoreo y control de acceso." />
+  <link rel="icon" href="#" />
+  <style>
+    /* Colores de marca */
+    :root{
+      --blue:#004aad; /* azul principal */
+      --yellow:#ffc107; /* amarillo */
+      --white:#ffffff;
+      --muted:#f5f7fb;
+      --text:#0b2545;
+      --radius:12px;
+      --maxw:1100px;
+      --gap:18px;
+      font-family: 'Poppins', system-ui, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--white),var(--muted));color:var(--text);}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;background:var(--blue);display:grid;place-items:center;color:var(--white);font-weight:700;border-radius:10px}
+    nav a{margin-left:16px;text-decoration:none;color:var(--text);font-weight:600}
+    .cta{background:var(--blue);color:var(--white);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:36px 0}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;line-height:1.5}
+    .cards{display:flex;flex-direction:column;gap:12px}
+    .card{background:var(--white);padding:14px;border-radius:14px;box-shadow:0 6px 18px rgba(10,20,40,0.06)}
+    .hero-visual{height:260px;background:linear-gradient(120deg,var(--blue),#2c6fd4);border-radius:14px;display:grid;place-items:center;color:var(--white);font-weight:700}
+
+    /* Services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+    .service{background:var(--white);padding:20px;border-radius:12px;min-height:140px}
+    .service h3{margin-top:0}
+
+    /* About */
+    .about{display:flex;gap:22px;align-items:center;padding:18px 0}
+    .about img{width:320px;border-radius:12px;object-fit:cover}
+
+    /* Contact */
+    .contact{background:linear-gradient(180deg,var(--white),#eef6ff);padding:20px;border-radius:12px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    form .full{grid-column:1/-1}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid #d7e3f5;font-size:14px}
+    button{grid-column:1/-1;padding:12px;border-radius:10px;border:0;background:var(--blue);color:var(--white);font-weight:700}
+
+    footer{padding:18px 0;text-align:center;color:#555}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:1fr}
+      .about{flex-direction:column}
+      form{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SC</div>
+        <div>
+          <div style="font-weight:800;">Seguricam</div>
+          <div style="font-size:12px;color:#27518a">Soluciones en seguridad</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a class="cta" href="#contacto">Cotizar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div>
+          <h1>Protegemos lo que más te importa</h1>
+          <p>Instalación, configuración y monitoreo de cámaras de seguridad CCTV, sistemas de alarma y control de acceso. Soluciones para hogares, comercios e industrias con soporte local y atención 24/7.</p>
+          <div class="cards">
+            <div class="card">
+              <strong>✔️ Instalación profesional</strong>
+              <div style="font-size:13px;color:#456">Instalamos cámaras con cableado estructurado, PoE y sistemas inalámbricos.</div>
+            </div>
+            <div class="card">
+              <strong>✔️ Mantenimiento y monitoreo</strong>
+              <div style="font-size:13px;color:#456">Planes mensuales y servicio técnico rápido y confiable.</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="hero-visual">
+            Imagen / video de producto
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios">
+        <h2 style="margin:8px 0">Nuestros servicios</h2>
+        <div class="services">
+          <div class="service">
+            <h3>Cámaras IP y CCTV</h3>
+            <p>Venta, instalación y configuración de cámaras HD, 4K, domo y PTZ con acceso remoto.</p>
+          </div>
+          <div class="service">
+            <h3>Monitoreo 24/7</h3>
+            <p>Centro de monitoreo y notificaciones ante detección de eventos, con historial y respaldos en la nube.</p>
+          </div>
+          <div class="service">
+            <h3>Mantenimiento técnico</h3>
+            <p>Soporte preventivo y correctivo, actualizaciones y diagnósticos periódicos.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="about">
+        <div style="flex:1">
+          <h2>Sobre Seguricam</h2>
+          <p>Seguricam es una empresa especializada en soluciones integrales de seguridad. Contamos con técnicos certificados y años de experiencia instalando sistemas para hogares, comercios y empresas. Nuestra prioridad es la confianza, la rapidez y el servicio local.</p>
+          <ul>
+            <li>Misión: Proteger personas y bienes con tecnología confiable.</li>
+            <li>Visión: Ser líderes en seguridad electrónica en la región.</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1581091870626-3f3d6f91f4d7?auto=format&fit=crop&w=800&q=60" alt="Técnico instalando cámara" />
+      </section>
+
+      <section id="contacto" style="margin-top:18px">
+        <h2>Contacto</h2>
+        <div class="contact">
+          <form id="contactForm" action="https://formspree.io/f/{YOUR_FORM_ID}" method="POST">
+            <input name="name" placeholder="Nombre" required />
+            <input name="email" type="email" placeholder="Correo" required />
+            <input name="phone" placeholder="Teléfono / WhatsApp" />
+            <textarea name="message" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+            <div style="font-size:13px;color:#556;margin-top:8px">O envía un WhatsApp a <a href="https://wa.me/593999999999" target="_blank">(593) 999 999 999</a></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer style="margin-top:28px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© Seguricam — Todos los derechos reservados</div>
+        <div style="font-size:13px;color:#456">Dirección: Tu ciudad • Tel: (593) 999 999 999 • <a href="#">Política de privacidad</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Pequeña validación y UX para el formulario
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      // Si no usas Formspree, puedes reemplazar el action con 'mailto:' o manejar via backend
+      // Aquí solo mostramos un mensaje y dejamos que el form se envíe.
+      alert('Gracias — tu mensaje está por enviarse.');
+    });
+  </script>
+</body>
+</html>
+
+
+
+<!-- README.md -->
+
+<!--
+README: Cómo usar y desplegar este sitio
+Archivo incluido en el mismo documento para referencia.\n-->
+
+# Seguricam - Sitio web (index.html)
+
+Este repositorio contiene un **sitio estático** en un solo archivo `index.html` (HTML + CSS + JS) adecuado para desplegar en GitHub Pages o Netlify.
+
+## Personalizar
+1. Reemplaza textos, teléfono, dirección y el logo (div.logo) por tus recursos.
+2. Cambia la imagen del hero por un video o imagen real.
+3. Si usas Formspree: crea un formulario en https://formspree.io y reemplaza `{YOUR_FORM_ID}` en el `action` del form.
+4. Cambia el link de WhatsApp por tu número real (formato internacional sin signos): `https://wa.me/5939XXXXXXXX`.
+
+## Cómo desplegar gratis
+
+### Opción A — GitHub Pages (rápido)
+1. Crea una cuenta en GitHub (si no tienes).
+2. Nuevo repositorio, súbelo con el archivo `index.html` en la raíz.
+3. Ve a Settings > Pages y selecciona la rama `main` (root), guarda.
+4. GitHub generará una URL: `https://<tuusuario>.github.io/<tu-repo>/` o si usas `username.github.io` será la raíz.
+
+### Opción B — Netlify (fácil y con dominio personalizado)
+1. Crea cuenta en Netlify (puedes usar GitHub para importar el repo).
+2. New site > Import from Git > selecciona tu repo.
+3. Build settings: como es sitio estático no necesitas comandos, Netlify detectará.
+4. Despliegue en segundos. Puedes agregar un dominio personalizado y certificados SSL gratis.
+
+### Opción C — Vercel (también gratis)
+1. Inicia en vercel.com y conecta tu repo.
+2. Importa el proyecto y despliega. Igual que Netlify.
+
+## Siguientes pasos recomendados
+- Preparar un dominio: `seguricam.ec` o `seguricamseguridad.com` y enlazarlo en Netlify/GitHub Pages.
+- Añadir Google Maps iframe en la sección contacto con la dirección real.
+- Implementar analytics (Google Analytics) y pixel de Facebook si usarás publicidad.
+- Añadir fotos reales de instalaciones y certificaciones.
+
+---
+
+Si quieres, puedo:
+- Generar la estructura del repo listo para subir (varios archivos) en un zip.
+- Convertir esto a React si prefieres administrar componentes.
+- Preparar textos finales y llamados a la acción más persuasivos.
+
+Dime qué quieres que haga ahora: generar archivos para descargar (zip), o que te guíe paso a paso para desplegar en GitHub Pages. :)
